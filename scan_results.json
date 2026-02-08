@@ -1,0 +1,1661 @@
+{
+    "last_updated": "2024-12-11T16:28:55.349384",
+    "scan_results": [
+        {
+            "package": "adduser",
+            "version": "3.118",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:40.767216Z"
+        },
+        {
+            "package": "apt",
+            "version": "1.8.2.3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:41.150392Z"
+        },
+        {
+            "package": "apt-utils",
+            "version": "1.8.2.3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:41.547920Z"
+        },
+        {
+            "package": "base-files",
+            "version": "10.3+deb10u12",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:41.954718Z"
+        },
+        {
+            "package": "base-passwd",
+            "version": "3.5.46",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:42.360993Z"
+        },
+        {
+            "package": "bash",
+            "version": "5.0-4",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:42.747923Z"
+        },
+        {
+            "package": "binutils",
+            "version": "2.31.1-16",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:43.132431Z"
+        },
+        {
+            "package": "binutils-common",
+            "version": "2.31.1-16",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:43.511353Z"
+        },
+        {
+            "package": "binutils-x86-64-linux-gnu",
+            "version": "2.31.1-16",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:43.897932Z"
+        },
+        {
+            "package": "bsdutils",
+            "version": "1:2.33.1-0.1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:44.287150Z"
+        },
+        {
+            "package": "bzip2",
+            "version": "1.0.6-9.2~deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:44.687650Z"
+        },
+        {
+            "package": "ca-certificates",
+            "version": "20200601~deb10u2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:45.090522Z"
+        },
+        {
+            "package": "coreutils",
+            "version": "8.30-3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:45.492514Z"
+        },
+        {
+            "package": "curl",
+            "version": "7.64.0-4+deb10u2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:45.880635Z"
+        },
+        {
+            "package": "dash",
+            "version": "0.5.10.2-5",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:46.265708Z"
+        },
+        {
+            "package": "debconf",
+            "version": "1.5.71+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:46.683473Z"
+        },
+        {
+            "package": "debian-archive-keyring",
+            "version": "2019.1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:47.091504Z"
+        },
+        {
+            "package": "debianutils",
+            "version": "4.8.6.1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:47.496739Z"
+        },
+        {
+            "package": "diffutils",
+            "version": "1:3.7-3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:47.902640Z"
+        },
+        {
+            "package": "dirmngr",
+            "version": "2.2.12-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:48.307084Z"
+        },
+        {
+            "package": "dpkg",
+            "version": "1.19.8",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:48.706492Z"
+        },
+        {
+            "package": "e2fsprogs",
+            "version": "1.44.5-1+deb10u3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:49.113944Z"
+        },
+        {
+            "package": "fdisk",
+            "version": "2.33.1-0.1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:49.494959Z"
+        },
+        {
+            "package": "findutils",
+            "version": "4.6.0+git+20190209-2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:49.874928Z"
+        },
+        {
+            "package": "fontconfig",
+            "version": "2.13.1-2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:50.258103Z"
+        },
+        {
+            "package": "fontconfig-config",
+            "version": "2.13.1-2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:50.642110Z"
+        },
+        {
+            "package": "fonts-dejavu-core",
+            "version": "2.37-1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:51.041170Z"
+        },
+        {
+            "package": "gcc-8-base",
+            "version": "8.3.0-6",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:51.447459Z"
+        },
+        {
+            "package": "git",
+            "version": "1:2.20.1-2+deb10u3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:51.826827Z"
+        },
+        {
+            "package": "git-man",
+            "version": "1:2.20.1-2+deb10u3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:52.235458Z"
+        },
+        {
+            "package": "gnupg",
+            "version": "2.2.12-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:52.614986Z"
+        },
+        {
+            "package": "gnupg-l10n",
+            "version": "2.2.12-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:53.000679Z"
+        },
+        {
+            "package": "gnupg-utils",
+            "version": "2.2.12-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:53.377651Z"
+        },
+        {
+            "package": "gpg",
+            "version": "2.2.12-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:53.766461Z"
+        },
+        {
+            "package": "gpg-agent",
+            "version": "2.2.12-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:54.149651Z"
+        },
+        {
+            "package": "gpg-wks-client",
+            "version": "2.2.12-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:54.530857Z"
+        },
+        {
+            "package": "gpg-wks-server",
+            "version": "2.2.12-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:54.917880Z"
+        },
+        {
+            "package": "gpgconf",
+            "version": "2.2.12-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:55.310324Z"
+        },
+        {
+            "package": "gpgsm",
+            "version": "2.2.12-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:55.686802Z"
+        },
+        {
+            "package": "gpgv",
+            "version": "2.2.12-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:56.068316Z"
+        },
+        {
+            "package": "grep",
+            "version": "3.3-1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:56.448741Z"
+        },
+        {
+            "package": "gzip",
+            "version": "1.9-3",
+            "cve_id": "N/A",
+            "severity": "MEDIUM",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:56.855501Z"
+        },
+        {
+            "package": "hostname",
+            "version": "3.21",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:57.244407Z"
+        },
+        {
+            "package": "init-system-helpers",
+            "version": "1.56+nmu1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:57.625373Z"
+        },
+        {
+            "package": "iproute2",
+            "version": "4.20.0-2+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:58.001220Z"
+        },
+        {
+            "package": "iputils-ping",
+            "version": "3:20180629-2+deb10u2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:58.410756Z"
+        },
+        {
+            "package": "libacl1",
+            "version": "2.2.53-4",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:58.791099Z"
+        },
+        {
+            "package": "libapr1",
+            "version": "1.6.5-1+b1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:59.172882Z"
+        },
+        {
+            "package": "libaprutil1",
+            "version": "1.6.1-4",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:59.573587Z"
+        },
+        {
+            "package": "libapt-inst2.0",
+            "version": "1.8.2.3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:27:59.987176Z"
+        },
+        {
+            "package": "libapt-pkg5.0",
+            "version": "1.8.2.3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:00.401945Z"
+        },
+        {
+            "package": "libassuan0",
+            "version": "2.5.2-1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:00.799401Z"
+        },
+        {
+            "package": "libattr1",
+            "version": "1:2.4.48-4",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:01.225701Z"
+        },
+        {
+            "package": "libaudit-common",
+            "version": "1:2.8.4-3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:01.614703Z"
+        },
+        {
+            "package": "libaudit1",
+            "version": "1:2.8.4-3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:02.015729Z"
+        },
+        {
+            "package": "libbinutils",
+            "version": "2.31.1-16",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:02.417877Z"
+        },
+        {
+            "package": "libblkid1",
+            "version": "2.33.1-0.1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:03.271164Z"
+        },
+        {
+            "package": "libbsd0",
+            "version": "0.9.1-2+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:03.676396Z"
+        },
+        {
+            "package": "libbz2-1.0",
+            "version": "1.0.6-9.2~deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:04.087443Z"
+        },
+        {
+            "package": "libc-bin",
+            "version": "2.28-10+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:04.507597Z"
+        },
+        {
+            "package": "libc6",
+            "version": "2.28-10+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:04.916783Z"
+        },
+        {
+            "package": "libcap-ng0",
+            "version": "0.7.9-2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:05.316553Z"
+        },
+        {
+            "package": "libcap2",
+            "version": "1:2.25-2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:05.720850Z"
+        },
+        {
+            "package": "libcap2-bin",
+            "version": "1:2.25-2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:06.119696Z"
+        },
+        {
+            "package": "libcom-err2",
+            "version": "1.44.5-1+deb10u3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:06.504653Z"
+        },
+        {
+            "package": "libcurl3-gnutls",
+            "version": "7.64.0-4+deb10u2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:06.885199Z"
+        },
+        {
+            "package": "libcurl4",
+            "version": "7.64.0-4+deb10u2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:07.420258Z"
+        },
+        {
+            "package": "libdb5.3",
+            "version": "5.3.28+dfsg1-0.5",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:07.820921Z"
+        },
+        {
+            "package": "libdebconfclient0",
+            "version": "0.249",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:08.206134Z"
+        },
+        {
+            "package": "libedit2",
+            "version": "3.1-20181209-1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:08.600127Z"
+        },
+        {
+            "package": "libelf1",
+            "version": "0.176-1.1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:08.985836Z"
+        },
+        {
+            "package": "liberror-perl",
+            "version": "0.17027-2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:09.372195Z"
+        },
+        {
+            "package": "libexpat1",
+            "version": "2.2.6-2+deb10u4",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:09.756798Z"
+        },
+        {
+            "package": "libext2fs2",
+            "version": "1.44.5-1+deb10u3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:10.142836Z"
+        },
+        {
+            "package": "libfdisk1",
+            "version": "2.33.1-0.1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:10.666631Z"
+        },
+        {
+            "package": "libffi6",
+            "version": "3.2.1-9",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:11.051263Z"
+        },
+        {
+            "package": "libfontconfig1",
+            "version": "2.13.1-2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:11.457061Z"
+        },
+        {
+            "package": "libfreetype6",
+            "version": "2.9.1-3+deb10u2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:11.849103Z"
+        },
+        {
+            "package": "libgcc1",
+            "version": "1:8.3.0-6",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:12.249334Z"
+        },
+        {
+            "package": "libgcrypt20",
+            "version": "1.8.4-5+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:12.645489Z"
+        },
+        {
+            "package": "libgdbm-compat4",
+            "version": "1.18.1-4",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:13.043318Z"
+        },
+        {
+            "package": "libgdbm6",
+            "version": "1.18.1-4",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:13.421568Z"
+        },
+        {
+            "package": "libgmp10",
+            "version": "2:6.1.2+dfsg-4+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:13.828173Z"
+        },
+        {
+            "package": "libgnutls30",
+            "version": "3.6.7-4+deb10u7",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:14.233543Z"
+        },
+        {
+            "package": "libgpg-error0",
+            "version": "1.35-1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:14.629127Z"
+        },
+        {
+            "package": "libgssapi-krb5-2",
+            "version": "1.17-3+deb10u3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:15.011927Z"
+        },
+        {
+            "package": "libhogweed4",
+            "version": "3.4.1-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:15.431728Z"
+        },
+        {
+            "package": "libidn2-0",
+            "version": "2.0.5-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:15.811150Z"
+        },
+        {
+            "package": "libk5crypto3",
+            "version": "1.17-3+deb10u3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:16.206043Z"
+        },
+        {
+            "package": "libkeyutils1",
+            "version": "1.6-6",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:16.594857Z"
+        },
+        {
+            "package": "libkrb5-3",
+            "version": "1.17-3+deb10u3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:16.988480Z"
+        },
+        {
+            "package": "libkrb5support0",
+            "version": "1.17-3+deb10u3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:17.367491Z"
+        },
+        {
+            "package": "libksba8",
+            "version": "1.3.5-2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:17.765174Z"
+        },
+        {
+            "package": "libldap-2.4-2",
+            "version": "2.4.47+dfsg-3+deb10u6",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:18.166321Z"
+        },
+        {
+            "package": "libldap-common",
+            "version": "2.4.47+dfsg-3+deb10u6",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:18.550675Z"
+        },
+        {
+            "package": "liblz4-1",
+            "version": "1.8.3-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:18.960248Z"
+        },
+        {
+            "package": "liblzma5",
+            "version": "5.2.4-1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:19.344451Z"
+        },
+        {
+            "package": "libmnl0",
+            "version": "1.0.4-2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:19.727920Z"
+        },
+        {
+            "package": "libmount1",
+            "version": "2.33.1-0.1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:20.132552Z"
+        },
+        {
+            "package": "libncurses6",
+            "version": "6.1+20181013-2+deb10u2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:20.517729Z"
+        },
+        {
+            "package": "libncursesw6",
+            "version": "6.1+20181013-2+deb10u2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:20.928217Z"
+        },
+        {
+            "package": "libnettle6",
+            "version": "3.4.1-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:21.334349Z"
+        },
+        {
+            "package": "libnghttp2-14",
+            "version": "1.36.0-2+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:21.717987Z"
+        },
+        {
+            "package": "libnpth0",
+            "version": "1.6-1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:22.121733Z"
+        },
+        {
+            "package": "libp11-kit0",
+            "version": "0.23.15-2+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:22.529890Z"
+        },
+        {
+            "package": "libpam-modules",
+            "version": "1.3.1-5",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:22.931896Z"
+        },
+        {
+            "package": "libpam-modules-bin",
+            "version": "1.3.1-5",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:23.331623Z"
+        },
+        {
+            "package": "libpam-runtime",
+            "version": "1.3.1-5",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:23.735121Z"
+        },
+        {
+            "package": "libpam0g",
+            "version": "1.3.1-5",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:24.134920Z"
+        },
+        {
+            "package": "libpcre2-8-0",
+            "version": "10.32-5",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:24.528128Z"
+        },
+        {
+            "package": "libpcre3",
+            "version": "2:8.39-12",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:24.909476Z"
+        },
+        {
+            "package": "libperl5.28",
+            "version": "5.28.1-6+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:25.299115Z"
+        },
+        {
+            "package": "libpng16-16",
+            "version": "1.6.36-6",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:25.697599Z"
+        },
+        {
+            "package": "libprocps7",
+            "version": "2:3.3.15-2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:26.079959Z"
+        },
+        {
+            "package": "libpsl5",
+            "version": "0.20.2-2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:26.487653Z"
+        },
+        {
+            "package": "libpython-stdlib",
+            "version": "2.7.16-1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:26.900538Z"
+        },
+        {
+            "package": "libpython2-stdlib",
+            "version": "2.7.16-1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:27.299526Z"
+        },
+        {
+            "package": "libpython2.7-minimal",
+            "version": "2.7.16-2+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:27.686422Z"
+        },
+        {
+            "package": "libpython2.7-stdlib",
+            "version": "2.7.16-2+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:28.083570Z"
+        },
+        {
+            "package": "libreadline7",
+            "version": "7.0-5",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:28.466865Z"
+        },
+        {
+            "package": "librtmp1",
+            "version": "2.4+20151223.gitfa8646d.1-2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:28.867935Z"
+        },
+        {
+            "package": "libsasl2-2",
+            "version": "2.1.27+dfsg-1+deb10u2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:29.254193Z"
+        },
+        {
+            "package": "libsasl2-modules-db",
+            "version": "2.1.27+dfsg-1+deb10u2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:29.662805Z"
+        },
+        {
+            "package": "libseccomp2",
+            "version": "2.3.3-4",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:30.068653Z"
+        },
+        {
+            "package": "libselinux1",
+            "version": "2.8-1+b1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:30.460295Z"
+        },
+        {
+            "package": "libsemanage-common",
+            "version": "2.8-2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:31.858237Z"
+        },
+        {
+            "package": "libsemanage1",
+            "version": "2.8-2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:32.267736Z"
+        },
+        {
+            "package": "libsepol1",
+            "version": "2.8-1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:32.666701Z"
+        },
+        {
+            "package": "libserf-1-1",
+            "version": "1.3.9-7+b10",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:33.049564Z"
+        },
+        {
+            "package": "libsmartcols1",
+            "version": "2.33.1-0.1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:33.441612Z"
+        },
+        {
+            "package": "libsqlite3-0",
+            "version": "3.27.2-3+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:33.887863Z"
+        },
+        {
+            "package": "libss2",
+            "version": "1.44.5-1+deb10u3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:34.278491Z"
+        },
+        {
+            "package": "libssh2-1",
+            "version": "1.8.0-2.1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:34.675513Z"
+        },
+        {
+            "package": "libssl1.1",
+            "version": "1.1.1n-0+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:35.091047Z"
+        },
+        {
+            "package": "libstdc++6",
+            "version": "8.3.0-6",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:35.480450Z"
+        },
+        {
+            "package": "libsvn1",
+            "version": "1.10.4-1+deb10u3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:35.874848Z"
+        },
+        {
+            "package": "libsystemd0",
+            "version": "241-7~deb10u8",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:36.275323Z"
+        },
+        {
+            "package": "libtasn1-6",
+            "version": "4.13-3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:36.670696Z"
+        },
+        {
+            "package": "libtinfo6",
+            "version": "6.1+20181013-2+deb10u2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:37.375308Z"
+        },
+        {
+            "package": "libudev1",
+            "version": "241-7~deb10u8",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:37.783346Z"
+        },
+        {
+            "package": "libunistring2",
+            "version": "0.9.10-1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:38.184840Z"
+        },
+        {
+            "package": "libutf8proc2",
+            "version": "2.3.0-1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:38.570413Z"
+        },
+        {
+            "package": "libuuid1",
+            "version": "2.33.1-0.1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:38.971652Z"
+        },
+        {
+            "package": "libxtables12",
+            "version": "1.8.2-4",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:39.353958Z"
+        },
+        {
+            "package": "libzstd1",
+            "version": "1.3.8+dfsg-3+deb10u2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:39.759510Z"
+        },
+        {
+            "package": "login",
+            "version": "1:4.5-1.1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:40.139196Z"
+        },
+        {
+            "package": "lsb-base",
+            "version": "10.2019051400",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:40.662927Z"
+        },
+        {
+            "package": "mawk",
+            "version": "1.3.3-17+b3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:41.057566Z"
+        },
+        {
+            "package": "mercurial",
+            "version": "4.8.2-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:41.441001Z"
+        },
+        {
+            "package": "mercurial-common",
+            "version": "4.8.2-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:41.851289Z"
+        },
+        {
+            "package": "mime-support",
+            "version": "3.62",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:42.235244Z"
+        },
+        {
+            "package": "mount",
+            "version": "2.33.1-0.1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:42.619319Z"
+        },
+        {
+            "package": "ncurses-base",
+            "version": "6.1+20181013-2+deb10u2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:42.995561Z"
+        },
+        {
+            "package": "ncurses-bin",
+            "version": "6.1+20181013-2+deb10u2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:43.400908Z"
+        },
+        {
+            "package": "netbase",
+            "version": "5.6",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:43.813367Z"
+        },
+        {
+            "package": "openssh-client",
+            "version": "1:7.9p1-10+deb10u2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:44.194164Z"
+        },
+        {
+            "package": "openssl",
+            "version": "1.1.1n-0+deb10u1",
+            "cve_id": "N/A",
+            "severity": "HIGH",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:44.576389Z"
+        },
+        {
+            "package": "p11-kit",
+            "version": "0.23.15-2+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:44.957236Z"
+        },
+        {
+            "package": "p11-kit-modules",
+            "version": "0.23.15-2+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:45.329746Z"
+        },
+        {
+            "package": "passwd",
+            "version": "1:4.5-1.1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:45.739948Z"
+        },
+        {
+            "package": "perl",
+            "version": "5.28.1-6+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:46.125373Z"
+        },
+        {
+            "package": "perl-base",
+            "version": "5.28.1-6+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:46.534977Z"
+        },
+        {
+            "package": "perl-modules-5.28",
+            "version": "5.28.1-6+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:46.916512Z"
+        },
+        {
+            "package": "pinentry-curses",
+            "version": "1.1.0-2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:47.295158Z"
+        },
+        {
+            "package": "procps",
+            "version": "2:3.3.15-2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:47.672164Z"
+        },
+        {
+            "package": "python",
+            "version": "2.7.16-1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:48.047453Z"
+        },
+        {
+            "package": "python-minimal",
+            "version": "2.7.16-1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:48.423403Z"
+        },
+        {
+            "package": "python2",
+            "version": "2.7.16-1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:48.800955Z"
+        },
+        {
+            "package": "python2-minimal",
+            "version": "2.7.16-1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:49.184555Z"
+        },
+        {
+            "package": "python2.7",
+            "version": "2.7.16-2+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:49.586759Z"
+        },
+        {
+            "package": "python2.7-minimal",
+            "version": "2.7.16-2+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:49.969776Z"
+        },
+        {
+            "package": "readline-common",
+            "version": "7.0-5",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:50.347374Z"
+        },
+        {
+            "package": "sed",
+            "version": "4.7-1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:50.730660Z"
+        },
+        {
+            "package": "sensible-utils",
+            "version": "0.0.12",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:51.120374Z"
+        },
+        {
+            "package": "subversion",
+            "version": "1.10.4-1+deb10u3",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:51.497174Z"
+        },
+        {
+            "package": "sysvinit-utils",
+            "version": "2.93-8",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:51.902846Z"
+        },
+        {
+            "package": "tar",
+            "version": "1.30+dfsg-6",
+            "cve_id": "N/A",
+            "severity": "MEDIUM",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:52.287953Z"
+        },
+        {
+            "package": "tzdata",
+            "version": "2021a-0+deb10u4",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:52.680985Z"
+        },
+        {
+            "package": "ucf",
+            "version": "3.0038+nmu1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:53.062762Z"
+        },
+        {
+            "package": "unzip",
+            "version": "6.0-23+deb10u2",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:53.447627Z"
+        },
+        {
+            "package": "util-linux",
+            "version": "2.33.1-0.1",
+            "cve_id": "N/A",
+            "severity": "HIGH",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:53.829457Z"
+        },
+        {
+            "package": "wget",
+            "version": "1.20.1-1.1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:54.206077Z"
+        },
+        {
+            "package": "xz-utils",
+            "version": "5.2.4-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:54.586618Z"
+        },
+        {
+            "package": "zlib1g",
+            "version": "1:1.2.11.dfsg-1+deb10u1",
+            "cve_id": "N/A",
+            "severity": "LOW",
+            "cvss_score": "N/A",
+            "description": "N/A",
+            "published_date": "2024-12-11T16:28:54.986463Z"
+        }
+    ]
+}

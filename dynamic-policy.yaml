@@ -1,0 +1,11 @@
+
+        apiVersion: v1
+        kind: ResourceQuota
+        metadata:
+          name: restrict-resource-usage-n-a
+          namespace: default
+        spec:
+          hard:
+            cpu: "2"
+            memory: "4Gi"
+        
